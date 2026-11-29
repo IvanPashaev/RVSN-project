@@ -3,7 +3,6 @@
 #include <lauxlib.h>
 #include <lua.h>
 
-#include "spu_soundmodule.bin.h"
 #include <soundlib/audioplayer.h>
 #include <stdio.h>
 

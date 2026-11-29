@@ -4,8 +4,11 @@
 #include "soundlib/audioplayer.h"
 #include "soundlib/spu_soundlib.h"
 #include <malloc.h>
+#include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
+
+extern const uint8_t spu_soundmodule_bin[];
 
 static short *bgm_buffer = NULL;
 static int bgm_cap = 0;

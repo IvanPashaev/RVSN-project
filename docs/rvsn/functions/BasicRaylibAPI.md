@@ -28,3 +28,18 @@ Drawing text with default raylib font
 | `font_size` | int | Yes | font size in px|
 | `r`,`g`,`b` | int | Yes | color in RGBA(0-255)|
 | `a` | int | Yes | transparency in RGBA(0-255)|
+
+## rvsn.GetScreenWidth
+
+Return width of screen
+
+**Syntax**
+`rvsn.GetScreenWidth()`
+
+## rvsn.GetScreenHeight
+
+Return height of screen
+
+**Syntax**
+`rvsn.GetScreenHeight()`
+

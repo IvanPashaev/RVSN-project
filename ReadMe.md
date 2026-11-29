@@ -1,3 +1,5 @@
+![LOGO](./misc/rvsn-mascot-wbg.png)
+
 # RVSN Project
 
 RaylibViSualNovel - visual novel engine for ps3, using lua 5.1.
